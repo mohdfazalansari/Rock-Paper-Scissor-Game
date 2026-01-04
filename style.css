@@ -1,0 +1,95 @@
+/*General Page Styling*/
+
+body{
+  background-color:#1D546D;
+  color: aliceblue;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.game-container{
+  text-align: center;
+  background-color: #689B8A;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+h1{
+  margin-bottom: 30px;
+}
+
+/*button style*/
+
+.buttons-container{
+  margin-bottom: 30px;
+}
+
+.move-button{
+  background-color: transparent; 
+  border: 3px solid white; 
+  padding: 15px;
+  margin: 10px;
+  cursor: pointer;
+  border-radius: 50%; 
+  transition: all 0.15s;
+  width: 100px;
+  height: 100px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.move-button:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: #4CAF50;
+}
+.move-button:active {
+  transform: scale(0.95); /* Shrink slightly when clicked */
+  background-color: rgba(76, 175, 80, 0.3);
+}
+.move-icon {
+  height: 50px; /* Adjust this number based on your image sizes */
+  width: auto;  /* Keeps the aspect ratio correct */
+}
+
+.move-icon-result {
+  height: 50px; /* Smaller than the main buttons */
+  margin: 0 10px;
+  vertical-align: middle;
+}
+
+.js-move {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.reset-button {
+  background-color: #f44336; /* Red */
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+/* Text Result Styling */
+.result-text {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.score-text {
+  margin-top: 20px;
+  color: #aaa;
+}
